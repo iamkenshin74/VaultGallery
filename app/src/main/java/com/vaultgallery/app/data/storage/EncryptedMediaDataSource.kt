@@ -28,7 +28,6 @@ class EncryptedMediaDataSource(
     private var opened = false
 
     override fun open(dataSpec: DataSpec): Long {
-        uri = dataSpec.uri
         currentUri = dataSpec.uri
         transferInitializing(dataSpec)
 
